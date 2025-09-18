@@ -5,6 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { useAuth } from "@/hooks/useAuth";
 import Landing from "@/pages/landing";
+import MFALogin from "@/pages/mfa-login";
 import Home from "@/pages/home";
 import Services from "@/pages/services";
 import ServiceDetails from "@/pages/service-details";
@@ -19,6 +20,7 @@ function Router() {
 
   return (
     <Switch>
+      <Route path="/login" component={MFALogin} />
       {isLoading || !isAuthenticated ? (
         <Route path="/" component={Landing} />
       ) : (

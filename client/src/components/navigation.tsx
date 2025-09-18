@@ -75,10 +75,10 @@ export default function Navigation() {
             ) : (
               <>
                 <Button variant="ghost" asChild data-testid="button-login">
-                  <a href="/api/login">Login</a>
+                  <Link href="/login">Login</Link>
                 </Button>
                 <Button asChild data-testid="button-signup">
-                  <a href="/api/login">Sign Up</a>
+                  <Link href="/login">Sign Up</Link>
                 </Button>
               </>
             )}

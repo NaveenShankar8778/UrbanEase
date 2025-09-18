@@ -91,7 +91,7 @@ export default function Landing() {
                     className="sm:px-8"
                     data-testid="button-continue"
                   >
-                    <Link href="/api/login">
+                    <Link href="/login">
                       Continue
                     </Link>
                   </Button>
